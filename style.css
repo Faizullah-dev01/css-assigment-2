@@ -1,0 +1,34 @@
+body {
+  background-color: rgb(202, 203, 203);
+}
+
+.main-head {
+  background-color: rgb(241, 210, 210);
+  color: rgba(163, 6, 6, 0.868);
+}
+
+.para-1 {
+  color: rgb(101, 100, 100);
+}
+
+.link-deco {
+  background-color: rgb(241, 255, 214);
+  color: rgb(16, 89, 16);
+}
+
+li {
+  color: rgb(101, 100, 100);
+}
+
+.para-2 {
+  color: rgb(101, 100, 100);
+}
+
+.para-3 {
+  background-color: rgb(241, 248, 200);
+  color: goldenrod;
+}
+
+.para-4 {
+  color: rgb(101, 100, 100);
+}
